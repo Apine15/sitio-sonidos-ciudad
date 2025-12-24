@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Sonidos de la Ciudad - Contacto</title>
+        <link rel="icon" href="./assets/favicon.ico" type="image/x-icon">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+            
+        <link rel="stylesheet" href="./css/contacto.css">
+    </head>
+
+    <body>
+
+        <!-- Encabezado -->
+        <header class="header">
+            <h1 class="header__title">Sonidos de la Ciudad</h1>
+            <p class="header__paragraph">¡Comunicate con nosotros, en cualquier momento, desde donde estés!</p>
+
+            <nav class="nav__bar">
+                <ul class="nav__list">
+                    <li><a class="nav__item" href="index.html">Inicio</a></li>
+                    <li><a class="nav__item" href="artistas.html">Artistas</a></li>
+                    <li><a class="nav__item" href="cronograma.html">Cronograma</a></li>
+                    <li><a class="nav__item" href="entradas.html">Entradas</a></li>
+                    <li><a class="nav__item" href="ubicacion.html">Ubicación</a></li>
+                    <li><a class="nav__item" href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Cuerpo Principal -->
+        <main class="main__container">
+
+            <h2 class="main__title">Formulario de Contacto</h2>
+            <p class="main__paragraph">Rellene el siguiente formulario para enviarnos sus consultas o comentarios. Todos los campos son obligatorios.</p>
+
+            <section class="main__section">
+                <!-- Formulario de Contacto -->
+                <form action="#" method="post">
+                    <fieldset class="form__container">
+                        <legend><strong>Datos de Contacto</strong></legend>
+                        
+                        <div class="form__item">
+                            <label for="nombre">Nombre:</label>
+                            <input type="text" id="nombre" name="nombre" required placeholder="Ingrese su nombre">
+                        </div>
+                        
+                        <div class="form__item">
+                            <label for="correo">Correo electrónico:</label>
+                            <input type="email" id="correo" name="correo" required placeholder="ejemplo@correo.com">
+                        </div>
+                        
+                        <div class="form__item">
+                            <label for="asunto">Asunto:</label>
+                            <input type="text" id="asunto" name="asunto" required placeholder="Asunto del mensaje">
+                        </div>
+                        
+                        <div class="form__item">
+                            <label for="mensaje">Mensaje:</label>
+                            <textarea id="mensaje" name="mensaje" rows="5" cols="30" required placeholder="Escriba su mensaje aquí"></textarea>
+                        </div>
+                        
+                        <div class="btn__container">
+                            <input type="submit" value="Enviar">
+                            <input type="reset" value="Limpiar">
+                        </div>
+                    </fieldset>
+                </form>
+            </section>
+        </main>
+
+        <!-- Pie de Página -->
+         <footer class="footer">
+            <p >© 2025 Sonidos de la Ciudad | Todos los derechos reservados</p>
+            <p>Contacto: <a class="footer__mail" href="mailto:info@sonidosdelaciudad.com">info@sonidosdelaciudad.com</a></p>
+        </footer>
+
+    </body>
+</html>

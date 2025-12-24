@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonidos de la Ciudad - Compra de Tickets</title>
+    <link rel="icon" href="./assets/favicon.ico" type="image/x-icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/compra-tickets.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1 class="header__title">Sonidos de la Ciudad</h1>
+        <p class="header__paragraph">¡Adquiere tus entradas y vive a flor de piel el festival!</p>
+
+        <nav class="nav__bar">
+            <ul class="nav__list">
+                <li><a class="nav__item" href="index.html">Inicio</a></li>
+                <li><a class="nav__item" href="artistas.html">Artistas</a></li>
+                <li><a class="nav__item" href="cronograma.html">Cronograma</a></li>
+                <li><a class="nav__item" href="entradas.html">Entradas</a></li>
+                <li><a class="nav__item" href="ubicacion.html">Ubicación</a></li>
+                <li><a class="nav__item" href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main__container">
+        <h2 class="main__title">Formulario de Compra de Tickets</h2>
+
+        <form id="ticketPurchaseForm" class="purchase-form" novalidate>
+            <fieldset class="form-section">
+                <legend>Datos del Comprador</legend>
+                <div class="form-group">
+                    <label for="fullName">Nombre completo:</label>
+                    <input type="text" id="fullName" name="fullName" required placeholder="Ej: Juan Pérez">
+                    <div class="error-message" id="fullNameError"></div>
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo electrónico:</label>
+                    <input type="email" id="email" name="email" required placeholder="Ej: correo@example.com">
+                    <div class="error-message" id="emailError"></div>
+                </div>
+                <div class="form-group">
+                    <label for="phoneNumber">Número de teléfono:</label>
+                    <input type="tel" id="phoneNumber" name="phoneNumber" required placeholder="Ej: 3851234567">
+                    <div class="error-message" id="phoneNumberError"></div>
+                </div>
+                <div class="form-group">
+                    <label for="dob">Fecha de nacimiento (DD/MM/YYYY):</label>
+                    <input type="text" id="dob" name="dob" required placeholder="Ej: 01/01/2000">
+                    <div class="error-message" id="dobError"></div>
+                </div>
+                <div class="form-group">
+                    <label for="country">País de residencia:</label>
+                    <select id="country" name="country" required>
+                        <option value="">Seleccione un país</option>
+                        </select>
+                    <div class="error-message" id="countryError"></div>
+                </div>
+            </fieldset>
+
+            <fieldset class="form-section">
+                <legend>Datos del Evento</legend>
+                <div class="form-group">
+                    <label for="eventSelect">Selección del Evento:</label>
+                    <select id="eventSelect" name="eventSelect" required>
+                        <option value="">Seleccione un evento</option>
+                        </select>
+                    <div class="error-message" id="eventSelectError"></div>
+                </div>
+                <div class="form-group">
+                    <label for="eventDate">Fecha del Evento:</label>
+                    <input type="text" id="eventDate" name="eventDate" readonly>
+                </div>
+                <div class="form-group">
+                    <label for="eventLocation">Ubicación del Evento:</label>
+                    <input type="text" id="eventLocation" name="eventLocation" readonly>
+                </div>
+                <div class="form-group">
+                    <label for="ticketType">Tipo de Entrada:</label>
+                    <select id="ticketType" name="ticketType" required>
+                        <option value="">Seleccione tipo</option>
+                        <option value="General">General</option>
+                        <option value="VIP">VIP</option>
+                        <option value="Palco">Palco</option>
+                    </select>
+                    <div class="error-message" id="ticketTypeError"></div>
+                </div>
+                <div class="form-group">
+                    <label for="ticketQuantity">Cantidad de Entradas (1-6):</label>
+                    <input type="number" id="ticketQuantity" name="ticketQuantity" min="1" max="6" required placeholder="1-6">
+                    <div class="error-message" id="ticketQuantityError"></div>
+                </div>
+            </fieldset>
+
+            <fieldset class="form-section">
+                <legend>Datos de Pago</legend>
+                <div class="form-group">
+                    <label for="cardNumber">Número de tarjeta de crédito:</label>
+                    <input type="text" id="cardNumber" name="cardNumber" required placeholder="Ej: 1234567890123456">
+                    <img id="cardTypeImage" src="" alt="Tipo de tarjeta" style="display:none; width: 50px; height: auto; margin-left: 10px;">
+                    <div class="error-message" id="cardNumberError"></div>
+                </div>
+                <div class="form-group">
+                    <label for="expirationDate">Fecha de vencimiento (MM/AA):</label>
+                    <input type="text" id="expirationDate" name="expirationDate" required placeholder="Ej: 12/28">
+                    <div class="error-message" id="expirationDateError"></div>
+                </div>
+                <div class="form-group">
+                    <label for="cvv">CVV:</label>
+                    <input type="text" id="cvv" name="cvv" required placeholder="Ej: 123">
+                    <div class="error-message" id="cvvError"></div>
+                </div>
+                <div class="form-group">
+                    <label for="cardName">Nombre en la tarjeta:</label>
+                    <input type="text" id="cardName" name="cardName" required placeholder="Ej: Juan Pérez">
+                    <div class="error-message" id="cardNameError"></div>
+                </div>
+            </fieldset>
+
+            <section class="summary-section" style="display: none;">
+                <h3>Resumen de Compra</h3>
+                <div id="purchaseSummary">
+                    </div>
+                <p class="totalPrice">Precio Total: <span id="totalPrice">0</span> ARS</p>
+            </section>
+
+            <div class="form-actions">
+                <p class="form-disabled-message" id="formDisabledMessage" style="color: red; display: none;">
+                    Por favor, complete y valide todos los campos antes de enviar.
+                </p>
+                <button type="submit" id="submitButton" disabled>Confirmar Compra</button>
+            </div>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 Sonidos de la Ciudad | Todos los derechos reservados</p>
+        <p>Contacto: <a class="footer__mail" href="mailto:info@sonidosdelaciudad.com">info@sonidosdelaciudad.com</a></p>
+    </footer>
+
+    <script src="./js/compra-tickets.js"></script>
+</body>
+
+</html>

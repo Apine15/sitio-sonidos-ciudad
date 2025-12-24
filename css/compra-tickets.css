@@ -1,0 +1,258 @@
+:root{
+    --raisin-black: #2D2A32;
+    --citrine: #DDD92A;
+    --maize: #EAE151;
+    --vanilla: #EEEFA8;
+    --baby-powder: #FAFDF6;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    background-color: var(--raisin-black);
+    color: var(--baby-powder);
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+}
+
+h3 { 
+    font-weight: 900;
+}
+
+
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: var(--citrine);
+    color: var(--raisin-black);
+    padding: 15px 0;
+    padding-bottom: 0;
+}
+
+.header__title {
+    font-size: 2.3rem;
+    padding-bottom: 10px;
+    font-weight: 900;
+    width: 90%;
+    max-width: 1024px;
+    margin: 0 auto;
+}
+
+.header__paragraph {
+    width: 90%;
+    max-width: 1024px;
+    font-size: 0.8rem;
+    letter-spacing: 1.5px;
+    padding-bottom: 10px;
+    font-weight: bold;
+    margin: 0 auto;
+}
+
+.nav__bar {
+    width: 100%;
+    background-color: var(--citrine);
+    padding: 5px;
+    margin: 0 auto;
+}
+
+.nav__list {
+    display: flex;
+    width: 90%;
+    flex-wrap: wrap;
+    gap: 5%;
+    justify-content: space-around;
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+}
+
+.nav__item {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--raisin-black);
+    font-weight: bold;
+    transition: transform 0.3s ease-in-out;
+}
+
+.nav__item:hover {
+    transform: scale(1.1);
+}
+
+/* Estilos básicos para el formulario para hacerlo visualmente atractivo */
+.main__container {
+    padding: 20px;
+    width: 90%;
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: var(--vanilla);
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.main__title {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.purchase-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-section {
+    border: 2px solid var(--citrine);
+    border-radius: 5px;
+    padding: 20px;
+    background-color: var(--vanilla);
+}
+
+.form-section legend {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #555;
+    padding: 0 10px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #444;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group input[type="number"],
+.form-group select {
+    width: calc(100% - 22px); /* Para tener en cuenta el padding y el borde */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="email"]:focus,
+.form-group input[type="tel"]:focus,
+.form-group input[type="number"]:focus,
+.form-group select:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.25);
+}
+
+.error-message {
+    color: red;
+    font-size: 0.9em;
+    margin-top: 5px;
+}
+
+.success-message {
+    color: green;
+    font-size: 0.9em;
+    margin-top: 5px;
+}
+
+.form-actions {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.form-actions button {
+    color: var(--raisin-black);
+    background-color: var(--citrine);
+    font-weight: 700;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.form-actions button:hover:not(:disabled) {
+    filter: brightness(1.5);
+}
+
+.form-actions button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+.form-disabled-message {
+    margin-bottom: 15px;
+}
+
+/* Estilos de la Sección de Resumen */
+.summary-section {
+    background-color: #e9f7ef;
+    color: var(--raisin-black);
+    border: 1px solid #cce8d6;
+    border-radius: 5px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.totalPrice {
+    font-weight: 700;
+}
+
+.summary-section h3 {
+    color: #28a745;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+#purchaseSummary p {
+    margin-bottom: 8px;
+    color: var(--raisin-black);
+}
+
+#totalPrice {
+    font-weight: bold;
+    color: #007bff;
+    font-size: 1.2em;
+}
+
+/* Estilo de la imagen del tipo de tarjeta */
+#cardTypeImage {
+    vertical-align: middle;
+    padding-top: 5px;
+}
+
+
+/* FOOTER */
+.footer {
+    width: 90%;
+    max-width: 1400px;
+    padding-top: 20px;
+    margin: 0 auto;
+    border-top: 1px solid var(--citrine);
+}
+
+.footer p {
+    text-align: center;
+    padding-top: 30px;
+    margin: 0 auto;
+}
+
+.footer__mail {
+    text-decoration: none;
+    padding-bottom: 30px;
+    color: var(--citrine);
+}

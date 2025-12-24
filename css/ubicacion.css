@@ -1,0 +1,155 @@
+:root{
+    --raisin-black: #2D2A32;
+    --citrine: #DDD92A;
+    --maize: #EAE151;
+    --vanilla: #EEEFA8;
+    --baby-powder: #FAFDF6;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    background-color: var(--raisin-black);
+    color: var(--baby-powder);
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+}
+
+h3 { 
+    font-weight: 900;
+}
+
+
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: var(--citrine);
+    color: var(--raisin-black);
+    padding: 15px 0;
+    padding-bottom: 0;
+}
+
+.header__title {
+    font-size: 2.3rem;
+    padding-bottom: 10px;
+    font-weight: 900;
+    width: 90%;
+    max-width: 1024px;
+    margin: 0 auto;
+}
+
+.header__paragraph {
+    width: 90%;
+    max-width: 1024px;
+    font-size: 0.8rem;
+    letter-spacing: 1.5px;
+    padding-bottom: 10px;
+    font-weight: bold;
+    margin: 0 auto;
+}
+
+.nav__bar {
+    width: 100%;
+    background-color: var(--citrine);
+    padding: 5px;
+    margin: 0 auto;
+}
+
+.nav__list {
+    display: flex;
+    width: 90%;
+    flex-wrap: wrap;
+    gap: 5%;
+    justify-content: space-around;
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+}
+
+.nav__item {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--raisin-black);
+    font-weight: bold;
+    transition: transform 0.3s ease-in-out;
+}
+
+.nav__item:hover {
+    transform: scale(1.1);
+}
+
+/* CONTENEDOR GENERAL */
+.main__container {
+    max-width: 1400px;
+    padding: 20px 0;
+    margin: 0 auto;
+}
+
+.main__title {
+    width: 90%;
+    max-width: 1024px;
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: 700;
+    padding-bottom: 20px;
+    margin: 0 auto;
+}
+
+.main__paragraph {
+    width: 90%;
+    max-width: 1024px;
+    text-align: center;
+    padding-bottom: 30px;
+    line-height: 1.5;
+    margin: 0 auto;
+}
+
+.section__map {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    max-width: 1024px;
+    padding-bottom: 30px;
+    margin: 0 auto;
+}
+
+.section__title {
+    width: 90%;
+    max-width: 1024px;
+    text-align: center;
+    padding-bottom: 20px;
+    margin: 0 auto;
+}
+
+.iframe__map {
+    width: 90%;
+    margin: 0 auto;
+}
+
+
+/* FOOTER */
+.footer {
+    width: 90%;
+    max-width: 1400px;
+    padding-top: 20px;
+    margin: 0 auto;
+    border-top: 1px solid var(--citrine);
+}
+
+.footer p {
+    text-align: center;
+    padding-top: 30px;
+    margin: 0 auto;
+}
+
+.footer__mail {
+    text-decoration: none;
+    padding-bottom: 30px;
+    color: var(--citrine);
+}

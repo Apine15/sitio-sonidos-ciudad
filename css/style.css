@@ -1,0 +1,383 @@
+
+:root{
+    --raisin-black: #2D2A32;
+    --citrine: #DDD92A;
+    --maize: #EAE151;
+    --vanilla: #EEEFA8;
+    --baby-powder: #FAFDF6;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    background-color: var(--raisin-black);
+    color: var(--baby-powder);
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+}
+
+h3 { 
+    font-weight: 900;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: var(--citrine);
+    color: var(--raisin-black);
+    padding: 15px 0;
+    padding-bottom: 0;
+}
+
+.header__paragraph {
+    width: 90%;
+    font-size: 0.8rem;
+    letter-spacing: 1.5px;
+    padding-bottom: 10px;
+    font-weight: bold;
+    margin: 0 auto;
+}
+
+.nav__bar {
+    width: 100%;
+    background-color: var(--citrine);
+    padding: 5px;
+    margin: 0 auto;
+}
+
+.nav__list {
+    display: flex;
+    width: 90%;
+    flex-wrap: wrap;
+    gap: 5%;
+    justify-content: space-around;
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+}
+
+.nav__item {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--raisin-black);
+    font-weight: bold;
+    transition: transform 0.3s ease-in-out;
+}
+
+.nav__item:hover {
+    transform: scale(1.1);
+}
+
+
+/* HERO */
+.hero {
+  display: flex;
+  position: relative;
+  width: 100%;
+  max-width: 1400px;
+  background-image: url('../img/bg_hero.jpg');
+  background-position: center;
+  background-size: cover;
+  min-height: 450px;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4); /* Negro con 50% de transparencia */
+}
+
+.hero__text {
+  width: 90%;
+  max-width: 1024px;
+  text-align: center;
+  font-size: 2.1rem;
+  border: 3px solid;
+  z-index: 1;
+
+  opacity: 0; /* Inicialmente invisible */
+  transform: translateY(20px); /* Comienza desplazado hacia abajo */
+  animation: fadeIn 1.5s ease-out forwards; /* Se ejecuta en la carga */
+}
+
+.hero__title {
+  padding: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  z-index: 1;
+
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeIn 2.5s ease-out forwards;
+
+  margin: 0 auto;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* CONTENEDOR GENERAL */
+.main__container {
+    max-width: 1400px;
+    padding: 20px 0;
+    margin: 0 auto;
+}
+
+/* SECCIÓN DE BIENVENIDA */
+.main__welcome {
+    width: 90%;
+    max-width: 1024px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.main__welcome h2, p {
+    width: 90%;
+    line-height: 1.5;
+    padding-bottom: 20px;
+    margin: 0 auto;
+}
+
+
+/* SECCIÓN DE ARTISTAS */
+.main__artists {
+    width: 90%;
+    max-width: 1200px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.main__artists h3, ul {
+    width: 90%;
+    padding: 0;
+    padding-bottom: 15px;
+    list-style: none;
+    margin: 0 auto;
+}
+
+.main__artists li {
+    width: 90%;
+    padding: 8px 0;
+    margin: 0 auto;
+}
+
+
+/* SECCIÓN DE GÉNEROS */
+.main__generos {
+    width: 90%;
+    max-width: 1200px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.main__generos h3, lu {
+    width: 90%;
+    padding: 0;
+    padding-bottom: 15px;
+    list-style: none;
+    margin: 0 auto;
+}
+
+.main__generos li {
+    width: 90%;
+    padding: 8px 0;
+    margin: 0 auto;
+}
+
+
+/* SECCIÓN DE UBICACIÓN */
+.main__ubicacion {
+    width: 90%;
+    max-width: 1200px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.main__ubicacion h3 {
+    width: 90%;
+    padding-bottom: 10px;
+    margin: 0 auto;
+}
+
+.main__ubicacion iframe {
+    width: 90%;
+    height: 300px;
+    padding-bottom: 20px;
+    margin: 0 auto;
+}
+
+
+/* SECCIÓN DE PROMOCIÓN */
+.main__promocion {
+    width: 90%;
+    max-width: 1200px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.main__promocion h3, iframe {
+    padding-bottom: 10px;
+    border: none;
+    margin: 0 auto;
+}
+
+.promocion__paragraph {
+    line-height: 1.5;
+    margin: 0 auto;
+}
+
+.main__promocion iframe {
+    width: 70%;
+    max-width: 800px;
+}
+
+
+/* SECCIÓN DE REDES */
+.main__redes {
+    width: 90%;
+    max-width: 1200px;
+    text-align: center;
+    padding-bottom: 20px;
+    margin: 0 auto;
+}
+
+.redes__title {
+    width: 90%;
+    max-width: 1024px;
+    color: var(--baby-powder);
+    padding: 30px 0 15px;
+    margin: 0 auto;
+}
+
+.icon__container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.a__icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 35px; /* Tamaño del círculo */
+    height: 35px;
+    border: 2px solid var(--citrine);
+    border-radius: 50%; /* Hace el círculo perfecto */
+    overflow: hidden;
+}
+
+.a__icon:hover {
+    border: 2px solid var(--baby-powder);
+}
+
+.img__icon {
+    width: 80%; /* Ajusta el tamaño del ícono dentro del círculo */
+    height: auto;
+}
+
+.img__icon:hover {
+    filter: brightness(5); /* Aumenta el brillo del ícono */
+    animation: vibrar 0.2s infinite alternate;
+}
+
+@keyframes vibrar {
+    0% { transform: rotate(1deg) translateX(2px); }
+    100% { transform: rotate(-1deg) translateX(-2px); }
+}
+
+
+/* FOOTER */
+.footer {
+    width: 90%;
+    max-width: 1400px;
+    padding-top: 20px;
+    border-top: 1px solid var(--citrine);
+    margin: 0 auto;
+}
+
+.footer p {
+    text-align: center;
+    padding-top: 20px;
+    margin: 0 auto;
+}
+
+.footer__mail {
+    text-decoration: none;
+    color: var(--citrine);
+}
+
+
+/* QUERYS - BREAKPOINT */
+
+@media (min-width:768px){
+    
+    .main__container {
+    max-width: 1400px;
+    padding: 20px 0;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: auto;
+    gap: 15px;
+    row-gap: 50px;
+
+    grid-template-areas: 
+            "welcome welcome welcome welcome"
+            "artists artists generos generos"
+            "ubicacion ubicacion promocion promocion"
+            ". redes redes .";
+    }
+
+    /* ASIGNAR AREAS */
+
+    .main__welcome {
+        grid-area: welcome;
+    }
+
+    .main__artists {
+        grid-area: artists;
+    }
+
+    .main__generos {
+        grid-area: generos;
+    }
+
+    .main__ubicacion {
+        grid-area: ubicacion;
+    }
+
+    .main__promocion {
+        grid-area: promocion;
+    }
+
+    .main__redes {
+        grid-area: redes;
+    }
+
+}
